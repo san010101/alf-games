@@ -40,6 +40,3 @@ Aliens: Neoplasma — это экшен-платформер 2019 года, ра
 рями, жадной корпорацией  и
 неисправным компьютером.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

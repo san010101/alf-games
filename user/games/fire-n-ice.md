@@ -39,6 +39,3 @@ Fire 'n Ice была представлена на CAFe 2003, где получ�
 положные стихии и  добраться
 до финала каждой локации.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

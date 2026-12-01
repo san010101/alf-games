@@ -45,6 +45,3 @@ Rock 'n Roll — это классическая аркадная игра-го�
 пропуск уровня-жми селект
 джойстик 1
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

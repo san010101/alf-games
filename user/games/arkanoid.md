@@ -47,6 +47,3 @@ Arkanoid, выпущенный в 1987 году компанией Imagine Softw
 влево при загрузке -
 бессмертие.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

@@ -58,6 +58,3 @@ l'Abbaye des Morts — это платформенная игра, действ�
 "
  "   дб "
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

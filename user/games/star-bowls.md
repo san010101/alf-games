@@ -51,6 +51,3 @@ Star Bowls известна сложным управлением и геймп�
 Для активации бесконечных по
 пыток нажмите вправо.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

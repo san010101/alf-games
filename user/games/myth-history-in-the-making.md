@@ -47,6 +47,3 @@ Myth: History in the Making известна своим захватывающи
 и врагов, завершаясь  финаль
 ной схваткой с дамероном.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

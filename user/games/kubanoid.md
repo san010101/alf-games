@@ -53,6 +53,3 @@
 джойстика 1 эльф
 FIRE а запусим DEMO режим
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

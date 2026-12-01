@@ -38,6 +38,3 @@ Mighty Final Fight — это сайд-скроллер beat 'em up, разра�
 герои способны остановить на
 силие и вернуть мир в город.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

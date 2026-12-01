@@ -44,6 +44,3 @@ Mad Mix 2 предлагает различные виды «кокосов» с
 После загрузки игры жми
 влево для бессмертия.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

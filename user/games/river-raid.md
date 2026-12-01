@@ -54,6 +54,3 @@ River Raid предлагает различные уровни и может б
 ожение мостов, когда по ним
 проходят танки.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

@@ -52,6 +52,3 @@ Mad Mix Game — это классическая игра в жанре лаби
 влево - бессмертие
 (выбрать при загрузке).
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

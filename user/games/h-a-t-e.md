@@ -46,6 +46,3 @@ H.A.T.E. (Hostile All Terrain Encounter) - это игра, действие к�
 тажер, пилот истребителя и к
 омандир.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

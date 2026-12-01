@@ -46,6 +46,3 @@ Nixy and the Seeds of Doom — это игра в жанре экшн-прикл
 Влево при загрузке -
 бессмертие.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

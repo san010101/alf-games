@@ -48,6 +48,3 @@ Automated Cave Explorer, выпущенная в 2019 году компание�
 собрать кристаллы с запасен-
 ной в них энергией.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

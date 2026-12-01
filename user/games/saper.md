@@ -40,6 +40,3 @@ Minesweeper возвращает классическую головоломку
   Цель   очистить поле не по
 дорвав ни одной мины.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

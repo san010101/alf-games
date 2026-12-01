@@ -50,6 +50,3 @@ Rock 'n Roll — это классическая аркадная игра-го�
 Влево при загрузке -
 тренер.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

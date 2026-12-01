@@ -54,6 +54,3 @@ TETRIS 2
    В игре 99 уровней.
    Желаю вам удачи :)
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

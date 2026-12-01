@@ -57,6 +57,3 @@ Bomb Jack — это классическая аркадная игра-плат
 
    Желаем удачи.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

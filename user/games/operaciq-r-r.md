@@ -58,6 +58,3 @@
 
   Адаптация для эльф 2025
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

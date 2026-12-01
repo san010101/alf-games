@@ -54,6 +54,3 @@
 гран-при кажется детской за-
 бавой.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

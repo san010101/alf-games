@@ -45,6 +45,3 @@ Castlevania: Spectral Interlude поддерживает несколько яз
   Адаптация игры для эльф от
   09.02.2026
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

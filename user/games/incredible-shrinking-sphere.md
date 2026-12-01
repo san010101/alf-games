@@ -48,6 +48,3 @@ Incredible Shrinking Sphere — это насыщенная экшеном из�
 для выбора бессмертия нажать
 влево во время загрузки игры
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

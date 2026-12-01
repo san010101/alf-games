@@ -47,6 +47,3 @@ Metro-Cross — это динамичная игра в жанре endless runne
 игроки играют
 последовательно.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

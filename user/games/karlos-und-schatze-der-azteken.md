@@ -39,6 +39,3 @@ Karlos und Schatze der Azteken — это головоломка, разрабо
 маску, открыть с  ее помощью
 дверь и выйти.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

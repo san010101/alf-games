@@ -52,6 +52,3 @@ Hammerfist — это аркадная игра, действие которой
 металис может достигать боле
 е высоких мест.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*

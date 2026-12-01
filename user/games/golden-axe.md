@@ -43,6 +43,3 @@ Golden Axe относится к жанрам экшен и beat 'em up с са�
 носцу должны три героя:
 варвар, амазонка и гном.
 ```
-
----
-*Сгенерировано ALF Suite для [https://github.com/san010101/alf-games](https://github.com/san010101/alf-games).*
