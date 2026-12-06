@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **кулак qрости** (`KULAK QROSTI`) |
 | **Год** | 1990 |
 | **Жанр** | Сайд-скроллеры Beat 'em up |
+| **Автор / Издатель** | Vivid Image, Shaun G. McClure, Gary Thornton, Mevlut Dinc / Activision Inc |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/100785) |
 
 ## Скриншоты

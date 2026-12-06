@@ -4,14 +4,15 @@
 
 | Параметр | Значение |
 | :--- | :--- |
-| **Название на «Эльфе»** | **TIP R-9** |
+| **Название на «Эльфе»** | **R-Type** (`R-TYPE`) |
 | **Год** | 1988 |
 | **Жанр** | Горизонтальные шмапы |
+| **Автор / Издатель** | Software Studios, Mark A. Jones, Robert L. Hylands |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/108256) |
 
 ## Скриншоты
 
-<a href="../images/r-type-1.gif"><img src="../images/r-type-1.gif" width="256" alt="R-Type"></a> <a href="../images/r-type-2.gif"><img src="../images/r-type-2.gif" width="256" alt="R-Type"></a> <a href="../images/r-type-3.png"><img src="../images/r-type-3.png" width="256" alt="R-Type"></a>
+<a href="../images/r-type-1.gif"><img src="../images/r-type-1.gif" width="256" alt="R-Type"></a> <a href="../images/r-type-2.gif"><img src="../images/r-type-2.gif" width="256" alt="R-Type"></a> <a href="../images/r-type-3.png"><img src="../images/r-type-3.png" width="256" alt="R-Type"></a> <a href="../images/r-type-4.png"><img src="../images/r-type-4.png" width="256" alt="R-Type"></a>
 
 ## Описание
 

@@ -4,14 +4,15 @@
 
 | Параметр | Значение |
 | :--- | :--- |
-| **Название на «Эльфе»** | **ROBOKOP** |
+| **Название на «Эльфе»** | **Robocop** (`ROBOCOP`) |
 | **Год** | 1988 |
 | **Жанр** | Тир |
+| **Автор / Издатель** | Dawn Drake, Bill Harbison, Crash, Jonathan Dunn, Mike Lamb |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/107955) |
 
 ## Скриншоты
 
-<a href="../images/robocop-1.png"><img src="../images/robocop-1.png" width="256" alt="RoboCop"></a> <a href="../images/robocop-2.gif"><img src="../images/robocop-2.gif" width="256" alt="RoboCop"></a> <a href="../images/robocop-3.gif"><img src="../images/robocop-3.gif" width="256" alt="RoboCop"></a> <a href="../images/robocop-4.gif"><img src="../images/robocop-4.gif" width="256" alt="RoboCop"></a> <a href="../images/robocop-5.gif"><img src="../images/robocop-5.gif" width="256" alt="RoboCop"></a> <a href="../images/robocop-6.gif"><img src="../images/robocop-6.gif" width="256" alt="RoboCop"></a>
+<a href="../images/robocop-1.png"><img src="../images/robocop-1.png" width="256" alt="RoboCop"></a> <a href="../images/robocop-2.gif"><img src="../images/robocop-2.gif" width="256" alt="RoboCop"></a> <a href="../images/robocop-3.gif"><img src="../images/robocop-3.gif" width="256" alt="RoboCop"></a> <a href="../images/robocop-4.gif"><img src="../images/robocop-4.gif" width="256" alt="RoboCop"></a>
 
 ## Описание
 

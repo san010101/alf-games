@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **новозеландцы** (`NOWOZELANDCY`) |
 | **Год** | 1991 |
 | **Жанр** | Классический Run 'n' Gun |
+| **Автор / Издатель** | Martin McDonald, Matty, James Higgins, Warren Lancashire |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/104933) |
 
 ## Скриншоты

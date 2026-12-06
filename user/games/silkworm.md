@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **[ELKOPRQD** |
 | **Год** | 1989 |
 | **Жанр** | Горизонтальные шмапы |
+| **Автор / Издатель** | Tecmo Ltd, Random Access, Barry Leitch, Nigel Brown, Ned Langman |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/109104) |
 
 ## Скриншоты

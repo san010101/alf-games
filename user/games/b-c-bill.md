@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **IWAN DO N.\\.** (`IWAN DO N.\\`) |
 | **Год** | 1984 |
 | **Жанр** | Экшен |
+| **Автор / Издатель** | Creative Technology Group Ltd, Steve Cain, Eric the Bear, Abdul Hafiz Ibrahim, Mark Butler |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/94373) |
 
 ## Скриншоты

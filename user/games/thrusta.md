@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **TQGA^** |
 | **Год** | 1983 |
 | **Жанр** | Шутер в лабиринте |
+| **Автор / Издатель** | Patrick J. Richmond, Roger Tissyman / Software Projects Ltd |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/111866) |
 
 ## Скриншоты

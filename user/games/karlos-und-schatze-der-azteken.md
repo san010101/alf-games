@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **Karlos** (`KARLOS`) |
 | **Год** | 2010 |
 | **Жанр** | Головоломка |
+| **Автор / Издатель** | Mayhem, Zont, Sam Style, riskej / Perspective Group |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/163900) |
 
 ## Скриншоты

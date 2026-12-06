@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **STAR WARS** |
 | **Год** | 1987 |
 | **Жанр** | Рельсовый шутер |
+| **Автор / Издатель** | Vektor Grafix, Derrick Austin, CAS, David Whittaker, Ciaran Gultnieks |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/110390) |
 
 ## Скриншоты

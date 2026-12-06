@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **REKA W OGNE** |
 | **Год** | 1984 |
 | **Жанр** | Вертикальные шмапы |
+| **Автор / Издатель** | Software Conversions Ltd, David Rowe, James Gurney, Carol Shaw / Activision Inc |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/107868) |
 
 ## Скриншоты

@@ -4,14 +4,15 @@
 
 | Параметр | Значение |
 | :--- | :--- |
-| **Название на «Эльфе»** | **крутой рик** (`KRUTOJ RIK`) |
+| **Название на «Эльфе»** | **Rick_Dangerous** (`RICK_DANGERO`) |
 | **Год** | 1989 |
 | **Жанр** | Экшен-платформеры |
+| **Автор / Издатель** | CORE Design Ltd, Terry Lloyd |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/107798) |
 
 ## Скриншоты
 
-<a href="../images/rick-dangerous-1.png"><img src="../images/rick-dangerous-1.png" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-2.gif"><img src="../images/rick-dangerous-2.gif" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-3.gif"><img src="../images/rick-dangerous-3.gif" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-4.png"><img src="../images/rick-dangerous-4.png" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-5.png"><img src="../images/rick-dangerous-5.png" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-6.png"><img src="../images/rick-dangerous-6.png" width="256" alt="Rick Dangerous"></a>
+<a href="../images/rick-dangerous-1.png"><img src="../images/rick-dangerous-1.png" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-2.gif"><img src="../images/rick-dangerous-2.gif" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-3.gif"><img src="../images/rick-dangerous-3.gif" width="256" alt="Rick Dangerous"></a> <a href="../images/rick-dangerous-4.png"><img src="../images/rick-dangerous-4.png" width="256" alt="Rick Dangerous"></a>
 
 ## Описание
 

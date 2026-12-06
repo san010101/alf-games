@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **KOSMOOREH** |
 | **Год** | 1984 |
 | **Жанр** | Классические платформеры |
+| **Автор / Издатель** | Patrick J. Richmond, Roger Tissyman, Software Projects / Software Projects Ltd |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/93749) |
 
 ## Скриншоты

@@ -7,11 +7,12 @@
 | **Название на «Эльфе»** | **Kubanoid** (`KUBANOID`) |
 | **Год** | 2025 |
 | **Жанр** | Игры с падающими блоками |
+| **Автор / Издатель** | Stardust |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/573905) |
 
 ## Скриншоты
 
-<a href="../images/kubanoid-1.png"><img src="../images/kubanoid-1.png" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-2.gif"><img src="../images/kubanoid-2.gif" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-3.png"><img src="../images/kubanoid-3.png" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-4.png"><img src="../images/kubanoid-4.png" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-5.png"><img src="../images/kubanoid-5.png" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-6.png"><img src="../images/kubanoid-6.png" width="256" alt="Кубаноид"></a>
+<a href="../images/kubanoid-1.png"><img src="../images/kubanoid-1.png" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-2.gif"><img src="../images/kubanoid-2.gif" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-3.png"><img src="../images/kubanoid-3.png" width="256" alt="Кубаноид"></a> <a href="../images/kubanoid-4.png"><img src="../images/kubanoid-4.png" width="256" alt="Кубаноид"></a>
 
 ## Описание
 

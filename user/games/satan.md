@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **SATANA** |
 | **Год** | 1989 |
 | **Жанр** | Beat 'em up |
+| **Автор / Издатель** | Anjana Soft, Jose Miguel Saiz Gomez, Manuel Rosas, Jose Antonio Carrera Merino, Luis Royo |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/108558) |
 
 ## Скриншоты

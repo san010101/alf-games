@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **диззи2 (рус)** (`DIZZI2 (RUS)`) |
 | **Год** | 1988 |
 | **Жанр** | Квесты-головоломки |
+| **Автор / Издатель** | The Oliver Twins, Neil Adamson, David Whittaker, Nigel Fletcher |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/126653) |
 
 ## Скриншоты

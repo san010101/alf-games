@@ -4,9 +4,11 @@
 
 | Параметр | Значение |
 | :--- | :--- |
-| **Название на «Эльфе»** | — |
+| **Название на «Эльфе»** | **Ночной рубеж** (`NO^NOJ RUBEV`) |
 | **Год** | 1990 |
 | **Жанр** | Run 'n' Gun |
+| **Автор / Издатель** | Иллюстрации: Bob Wakelin Авторы: Charles Davies, James Bagley, Keith Tinman Издатели: Ocean Software Ltd Производитель: Special FX Software Ltd |
+| **Источник** | [ZX-Art ↗](https://zxart.ee/prod/104270) |
 
 ## Скриншоты
 

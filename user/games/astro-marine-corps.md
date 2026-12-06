@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **KOSMODESANT** |
 | **Год** | 1989 |
 | **Жанр** | Классический Run 'n' Gun |
+| **Автор / Издатель** | Creepsoft, Pablo Ariza, Jose Antonio Martin Tello, Ciruelo Cabral |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/93731) |
 
 ## Скриншоты

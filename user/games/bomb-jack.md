@@ -4,9 +4,10 @@
 
 | Параметр | Значение |
 | :--- | :--- |
-| **Название на «Эльфе»** | **KOLQ SAPER** |
+| **Название на «Эльфе»** | **BombJack** (`BOMBJACK`) |
 | **Год** | 1986 |
 | **Жанр** | Классические платформеры |
+| **Автор / Издатель** | KAZ, Paul Holmes, Andy Williams, Stuart Campbell / Elite Systems Ltd |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/94917) |
 
 ## Скриншоты

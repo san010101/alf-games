@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **Космо Атака** (`KOSMO ATAKA`) |
 | **Год** | 1989 |
 | **Жанр** | Изометрический Shoot 'em Up |
+| **Автор / Издатель** | Vortex Software, Ben Daglish, Costa Panayi, Colin Dooley |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/100893) |
 
 ## Скриншоты

@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **TURRIKAN** |
 | **Год** | 1990 |
 | **Жанр** | Run 'n' Gun |
+| **Автор / Издатель** | Probe Software Ltd, J.B.Guzzler, Daren White, Celal Kandemiroglu / Rainbow Arts |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/112694) |
 
 ## Скриншоты

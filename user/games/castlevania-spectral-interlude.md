@@ -7,11 +7,12 @@
 | **Название на «Эльфе»** | **кастлевания** (`KASTLEWANIQ`) |
 | **Год** | 2015 |
 | **Жанр** | Метроидвания |
+| **Автор / Издатель** | diver, Darkman007, SaNchez, Лев Гринберг / Rewind Team |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/189835) |
 
 ## Скриншоты
 
-<a href="../images/castlevania-spectral-interlude-1.png"><img src="../images/castlevania-spectral-interlude-1.png" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-2.gif"><img src="../images/castlevania-spectral-interlude-2.gif" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-3.gif"><img src="../images/castlevania-spectral-interlude-3.gif" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-4.gif"><img src="../images/castlevania-spectral-interlude-4.gif" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-5.png"><img src="../images/castlevania-spectral-interlude-5.png" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-6.png"><img src="../images/castlevania-spectral-interlude-6.png" width="256" alt="Castlevania: Spectral Interlude"></a>
+<a href="../images/castlevania-spectral-interlude-1.png"><img src="../images/castlevania-spectral-interlude-1.png" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-2.gif"><img src="../images/castlevania-spectral-interlude-2.gif" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-3.gif"><img src="../images/castlevania-spectral-interlude-3.gif" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-4.gif"><img src="../images/castlevania-spectral-interlude-4.gif" width="256" alt="Castlevania: Spectral Interlude"></a> <a href="../images/castlevania-spectral-interlude-5.png"><img src="../images/castlevania-spectral-interlude-5.png" width="256" alt="Castlevania: Spectral Interlude"></a>
 
 ## Описание
 

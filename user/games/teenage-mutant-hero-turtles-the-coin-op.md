@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **черепахи** (`^EREPAHI`) |
 | **Год** | 1991 |
 | **Жанр** | Сайд-скроллеры Beat 'em up |
+| **Автор / Издатель** | Probe Software Ltd, Doug Townsley, Dave Semmens, Konami |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/111566) |
 
 ## Скриншоты

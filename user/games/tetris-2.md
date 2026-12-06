@@ -4,14 +4,15 @@
 
 | Параметр | Значение |
 | :--- | :--- |
-| **Название на «Эльфе»** | **TETRIS 2** |
+| **Название на «Эльфе»** | **Tetris_II** (`TETRIS_II`) |
 | **Год** | 1990 |
 | **Жанр** | Игры с падающими блоками |
+| **Автор / Издатель** | Michal Hlaváč, Fuxoft |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/111732) |
 
 ## Скриншоты
 
-<a href="../images/tetris-2-1.gif"><img src="../images/tetris-2-1.gif" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-2.png"><img src="../images/tetris-2-2.png" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-3.gif"><img src="../images/tetris-2-3.gif" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-4.png"><img src="../images/tetris-2-4.png" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-5.gif"><img src="../images/tetris-2-5.gif" width="256" alt="Tetris 2"></a> <a href="https://zxart.ee/screenshot/id:575670/ezgif.com-optimize (2).gif"><img src="https://zxart.ee/screenshot/id:575670/ezgif.com-optimize (2).gif" width="256" alt="Tetris 2"></a>
+<a href="../images/tetris-2-1.gif"><img src="../images/tetris-2-1.gif" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-2.png"><img src="../images/tetris-2-2.png" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-3.gif"><img src="../images/tetris-2-3.gif" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-4.png"><img src="../images/tetris-2-4.png" width="256" alt="Tetris 2"></a> <a href="../images/tetris-2-5.gif"><img src="../images/tetris-2-5.gif" width="256" alt="Tetris 2"></a>
 
 ## Описание
 

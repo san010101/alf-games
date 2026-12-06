@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **гонки ле ман** (`GONKI LE MAN`) |
 | **Год** | 1988 |
 | **Жанр** | Гонки с видом сзади |
+| **Автор / Издатель** | Sentient Software Ltd, Bill Harbison, Jonathan Dunn, Alick Morrall, Mike Lamb |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/113349) |
 
 ## Скриншоты

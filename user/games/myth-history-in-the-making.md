@@ -7,6 +7,7 @@
 | **Название на «Эльфе»** | **миф** (`MIF`) |
 | **Год** | 1989 |
 | **Жанр** | Приключение |
+| **Автор / Издатель** | Concept Animations, Neil Dodwell / System 3 Software Ltd |
 | **Источник** | [ZX-Art ↗](https://zxart.ee/prod/104863) |
 
 ## Скриншоты
